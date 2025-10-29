@@ -1,0 +1,74 @@
+{
+  "coffee": [
+    {
+      "name": "Espresso",
+      "description": "Strong, aromatic Italian coffee"
+    },
+    {
+      "name": "Cappuccino",
+      "description": "Espresso with steamed milk and foam"
+    },
+    {
+      "name": "Latte Macchiato",
+      "description": "Layered espresso and steamed milk"
+    },
+    {
+      "name": "Americano",
+      "description": "Espresso with hot water"
+    },
+    {
+      "name": "Flat White",
+      "description": "Double espresso with microfoam milk"
+    }
+  ],
+  "cakes": [
+    {
+      "name": "Käsekuchen",
+      "description": "Traditional German cheesecake"
+    },
+    {
+      "name": "Apfelstrudel",
+      "description": "Classic apple strudel with cinnamon"
+    },
+    {
+      "name": "Schokoladenkuchen",
+      "description": "Rich chocolate cake"
+    },
+    {
+      "name": "Obstkuchen",
+      "description": "Seasonal fruit tart"
+    }
+  ],
+  "dishes": [
+    {
+      "name": "Belegte Brötchen",
+      "description": "Fresh sandwiches"
+    },
+    {
+      "name": "Salate",
+      "description": "Seasonal salads"
+    },
+    {
+      "name": "Suppen",
+      "description": "Daily soup specials"
+    }
+  ],
+  "beverages": [
+    {
+      "name": "Wine Selection",
+      "description": "Curated wine menu"
+    },
+    {
+      "name": "Beer",
+      "description": "Local and imported beers"
+    },
+    {
+      "name": "Fresh Juices",
+      "description": "Seasonal fruit juices"
+    },
+    {
+      "name": "Tea Selection",
+      "description": "Various tea options"
+    }
+  ]
+}

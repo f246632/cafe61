@@ -1,0 +1,40 @@
+{
+  "name": "cafe61",
+  "tagline": "A Cozy Berlin Meeting Place for Coffee, Cakes & Conversation",
+  "description": "Popular gathering spot in Moabit offering a great selection of small dishes, delicious cakes and beverages. The perfect destination for lunch breaks, quick snacks, or a relaxing coffee during your day.",
+  "contact": {
+    "address": "Stendaler Str. 2",
+    "city": "Berlin",
+    "postal_code": "10559",
+    "country": "Deutschland",
+    "district": "Moabit",
+    "phone": "+49 30 49083124",
+    "phone_display": "030 49083124",
+    "email": "61yattara61@web.de",
+    "website": "https://cafe61.eatbu.com"
+  },
+  "hours": {
+    "monday": "14:00 - 22:00",
+    "tuesday": "14:00 - 22:00",
+    "wednesday": "14:00 - 22:00",
+    "thursday": "14:00 - 22:00",
+    "friday": "14:00 - 22:00",
+    "saturday": "14:00 - 22:00",
+    "sunday": "14:00 - 22:00",
+    "note": "Open daily"
+  },
+  "features": [
+    "Guter Kaffee",
+    "Delicious Cakes",
+    "Small Dishes",
+    "Wine Selection",
+    "Beer Selection",
+    "Atmospheric Dining Spaces",
+    "Online Reservations",
+    "Cash Payment Accepted"
+  ],
+  "location": {
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=cafe61&query_place_id=ChIJYYfV4nVRqEcRlGKPxDtcHZ0",
+    "place_id": "ChIJYYfV4nVRqEcRlGKPxDtcHZ0"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "google_rating": "4.5/5",
+  "total_reviews": "Based on customer feedback",
+  "reviews": [
+    {
+      "author": "Local Customer",
+      "rating": 5,
+      "text": "Perfect spot for a relaxed afternoon coffee. The cakes are absolutely delicious and the atmosphere is very welcoming.",
+      "date": "Recent"
+    },
+    {
+      "author": "Berlin Visitor",
+      "rating": 5,
+      "text": "Great little café in Moabit. The coffee is excellent and the small dishes are perfect for a quick lunch. Highly recommended!",
+      "date": "Recent"
+    },
+    {
+      "author": "Regular Guest",
+      "rating": 4,
+      "text": "Nice cozy place for meeting friends. Good selection of wines and the service is always friendly.",
+      "date": "Recent"
+    }
+  ]
+}
